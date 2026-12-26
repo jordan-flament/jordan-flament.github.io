@@ -1,0 +1,153 @@
+{
+  "compagnons": {
+    "logo": "/images/compagnons.jpg",
+    "text": "Après avoir passé 3 années à préparer mon bac chez les Compagnons du Devoir et du Tour de France, je me suis lancé sur le Tour de France. Cette aventure m'a permis de travailler aux quatre coins du pays dans de nombreuses entreprises de secteurs différents. J'y ai découvert une passion particulière pour l'industrie, l'électricité et l'automatisme.",
+    "link": "https://compagnons-du-devoir.com/les-metiers/electrotechnique/",
+    "linkLabel": "Visiter le site - Métier d'électrotechnicien"
+  },
+  "intro": "Voici l'évolution en parallèle de ma formation théorique et de mon expérience concrète en entreprise depuis la sortie du collège.",
+  "mapTitle": "Découvrez les lieux où j'ai travaillé et étudié !",
+  "mapEmbedUrl": "https://www.google.com/maps/d/u/0/embed?mid=19ZCTunMfb4iA7ofJiCRShvcs7SDFyaI&ehbc=2E312F",
+  "formations": [
+    {
+      "period": "09/2025 - En cours",
+      "title": "Diplôme d'ingénieur en génie électrique et mécatronique",
+      "school": "Polytech'Lille",
+      "logo": "/images/polytech.jpg",
+      "location": "59655 - Villeneuve d'Ascq",
+      "mention": ""
+    },
+    {
+      "period": "09/2024 - 08/2025",
+      "title": "Licence pro Systèmes Automatisés, Réseaux et Informatique Industriel",
+      "school": "Proméo Formation",
+      "logo": "/images/promeo.jpg",
+      "location": "80080 - Amiens",
+      "mention": "Mention : Bien"
+    },
+    {
+      "period": "09/2022 - 08/2024",
+      "title": "BTS électrotechnique",
+      "school": "Les compagnons du devoir et du tour de France",
+      "logo": "/images/compagnons.jpg",
+      "location": "37100 - Tours",
+      "mention": ""
+    },
+    {
+      "period": "09/2022 - 08/2023",
+      "title": "Titre pro Technicien Supérieur en Maintenance Industrielle",
+      "school": "Les compagnons du devoir et du tour de France",
+      "logo": "/images/compagnons.jpg",
+      "location": "37100 - Tours",
+      "mention": ""
+    },
+    {
+      "period": "09/2021 - 08/2022",
+      "title": "Titre pro Technicien en Maintenance Industrielle",
+      "school": "Les compagnons du devoir et du tour de France",
+      "logo": "/images/compagnons.jpg",
+      "location": "59491 - Villeneuve d'Ascq",
+      "mention": ""
+    },
+    {
+      "period": "09/2018 - 08/2021",
+      "title": "Bac Pro Métier de l'Électricité et de ses Environnements Connectés",
+      "school": "Les compagnons du devoir et du tour de France",
+      "logo": "/images/compagnons.jpg",
+      "location": "59491 - Villeneuve d'Ascq",
+      "mention": "Mention : Très bien"
+    },
+    {
+      "period": "09/2018 - 08/2020",
+      "title": "BEP Électrotechnique",
+      "school": "Les compagnons du devoir et du tour de France",
+      "logo": "/images/compagnons.jpg",
+      "location": "59491 - Villeneuve d'Ascq",
+      "mention": ""
+    }
+  ],
+  "experiences": [
+    {
+      "period": "09/2024 - En cours",
+      "role": "Apprenti Ingénieur Automaticien",
+      "company": "Pouchain SAS",
+      "logo": "/images/pouchain.jpg",
+      "location": "59553 - Cuincy",
+      "missions": [
+        "Programmation d'automates",
+        "Réalisation de supervisions",
+        "TIA Portal, Step 7, PCS7",
+        "EcoStruxure, Unity Pro, PL7-pro",
+        "PcVue",
+        "PnozMultiConfigurator",
+        "Windowserie",
+        "Réseaux",
+        "Réalisation de schémas électriques (See-Electrical Expert)"
+      ]
+    },
+    {
+      "period": "09/2023 - 08/2024",
+      "role": "Apprenti Électrotechnicien",
+      "company": "SGM Industry",
+      "logo": "/images/sgm.jpg",
+      "location": "33830 - Belin-Béliet",
+      "missions": [
+        "Réalisation de machines pour des parcs à bois, scieries",
+        "Étude électrique (E-plan - See-Electrical Expert)",
+        "Automatisme (TIA Portal)",
+        "Réalisation des armoires électriques",
+        "Réalisation du câblage machine",
+        "Essais et validation",
+        "Dépannage - SAV",
+        "Devis et commande"
+      ]
+    },
+    {
+      "period": "09/2022 - 08/2023",
+      "role": "Apprenti Technicien de maintenance itinérant",
+      "company": "MécaService",
+      "logo": "/images/mecaservice.png",
+      "location": "56350 - Rieux",
+      "missions": [
+        "Maintenance mécanique",
+        "Maintenance électrique",
+        "Maintenance pneumatique",
+        "Maintenance hydraulique",
+        "Transfert industriel",
+        "Dépannage",
+        "Devis et étude électrique"
+      ]
+    },
+    {
+      "period": "09/2021 - 08/2022",
+      "role": "Apprenti monteur-câbleur",
+      "company": "Eurodifroid",
+      "logo": "/images/eurodifroid.jpg",
+      "location": "49140 - Seiches-sur-le-Loir",
+      "missions": [
+        "Réalisation de machines de refroidissement",
+        "Réalisation de coffrets et armoires électriques",
+        "Câblage machine",
+        "Auto-contrôle"
+      ]
+    },
+    {
+      "period": "09/2018 - 08/2021",
+      "role": "Apprenti électricien",
+      "company": "Ecotechnics",
+      "logo": "/images/ecotechnics.jpg",
+      "location": "59650 - Villeneuve d'Ascq",
+      "missions": [
+        "Réalisation d'installations électriques domestiques et tertiaires",
+        "Courant fort (CFO)",
+        "Courant faible (CFA)",
+        "Contrôle d'accès",
+        "Incendie",
+        "Réseau Ethernet",
+        "Intrusion",
+        "Vidéo-surveillance",
+        "Gestion de chantier"
+      ]
+    }
+  ]
+}

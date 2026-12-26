@@ -1,15 +1,38 @@
-name: Deploy MkDocs
+name: Deploy Portfolio
+
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          python-version: 3.x
-      - run: pip install mkdocs-material
-      - run: mkdocs gh-deploy --force
+          node-version: '20'
+
+      - name: Build projects index from Markdown
+        run: node scripts/build-projects-index.mjs
+
+      - name: Prepare static site folder
+        run: |
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          cp -r css js content images _site/
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          force_orphan: true

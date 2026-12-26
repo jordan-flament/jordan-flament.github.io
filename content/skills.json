@@ -1,0 +1,65 @@
+{
+  "intro": "Un aperçu des logiciels, matériels et technologies que j'utilise et configure au quotidien dans le monde industriel :",
+  "categories": [
+    {
+      "emoji": "🤖",
+      "title": "Automatisme",
+      "color": "blue",
+      "items": [
+        "TIA Portal",
+        "PCS7",
+        "Step 7",
+        "EcoStruxure",
+        "Unity Pro",
+        "PL7-pro"
+      ]
+    },
+    {
+      "emoji": "⚡",
+      "title": "Étude Électrique",
+      "color": "amber",
+      "items": [
+        "See-Electrical Expert",
+        "E-plan",
+        "FluidSim",
+        "Lecture & Création de schémas"
+      ]
+    },
+    {
+      "emoji": "🖥️",
+      "title": "Supervision & Sécurité",
+      "color": "purple",
+      "items": [
+        "PcVue",
+        "WinCC",
+        "PnozMultiConfigurator",
+        "Windowserie",
+        "Réseaux Industriels"
+      ]
+    },
+    {
+      "emoji": "🔧",
+      "title": "Terrain & Maintenance",
+      "color": "red",
+      "items": [
+        "Câblage d'armoires",
+        "Mécanique",
+        "Pneumatique",
+        "Hydraulique",
+        "Recherche de pannes"
+      ]
+    },
+    {
+      "emoji": "💻",
+      "title": "Informatique & Robotique",
+      "color": "teal",
+      "items": [
+        "C++ / C / Python",
+        "PHP / JavaScript",
+        "HTML / CSS / LaTeX",
+        "Windows / Linux",
+        "Robotique : Fanuc / Stäubli"
+      ]
+    }
+  ]
+}
