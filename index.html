@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Jordan Flament — Automatisme &amp; Mécatronique</title>
+  <meta name="description" content="Portfolio de Jordan Flament, Ingénieur en génie électrique et mécatronique en formation, spécialisé en automatisme industriel et médaillé WorldSkills.">
+  <link id="favicon" rel="icon" href="./images/france.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-06NNT8QSN9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-06NNT8QSN9');
+  </script>
+</head>
+<body>
+  <canvas id="network-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Retour à l'accueil">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="brand-name">Jordan Flament</span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#competences" class="nav-link">Compétences</a>
+        <a href="#parcours" class="nav-link">Parcours</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#worldskills" class="nav-link">WorldSkills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Changer de thème" title="Basculer mode sombre / clair">
+          <span class="theme-icon-sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <a id="nav-cv-btn" href="./images/CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>CV</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="site-main">
+    <div id="home-view">
+      <section id="accueil" class="hero section"></section>
+      <section id="competences" class="section"></section>
+      <section id="parcours" class="section"></section>
+      <section id="projets" class="section"></section>
+      <section id="worldskills" class="section"></section>
+      <section id="contact" class="section"></section>
+    </div>
+
+    <div id="project-view" class="project-view hidden" aria-live="polite"></div>
+
+    <div id="error-view" class="container error-box hidden" role="alert">
+      <h2>Impossible de charger le portfolio</h2>
+      <p>Vérifiez que les fichiers du dossier <code>content/</code> sont accessibles.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 Jordan Flament — Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#accueil">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CV shortcut -->
+  <a id="floating-cv" href="./images/CV.pdf" target="_blank" rel="noopener noreferrer" class="floating-cv" aria-label="Télécharger mon CV (PDF)">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+    <span>Télécharger mon CV</span>
+  </a>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Aperçu de l'image">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Fermer l'aperçu">×</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

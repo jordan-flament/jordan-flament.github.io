@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "ligne-embouteillage-yacco",
+    "title": "Convoyage d'une ligne d'embouteillage",
+    "emoji": "🤖",
+    "summary": "Étude et développement du programme automate et de la supervision d'une ligne d'embouteillage de bidons d'huile.",
+    "status": "Terminé",
+    "accent": "blue",
+    "order": 1,
+    "cover": "/images/LigneYacco.png",
+    "objective": "Assurer la gestion globale du convoyage entre les différentes machines de la ligne et piloter les échanges d'informations entre l'automate central et les équipements.",
+    "duration": "6 Jours",
+    "tags": [
+      "Siemens S7-1200",
+      "IHM Unified",
+      "Profinet",
+      "ATV-320"
+    ],
+    "timeline": [
+      "1 jour : Analyse fonctionnelle",
+      "3 jours : Développement (Prog & IHM)",
+      "1 jour : Essais en atelier",
+      "1 jour : Mise en service chez le client"
+    ],
+    "hardware": [
+      "Automate Siemens S7-1200",
+      "Écran IHM Unified Siemens",
+      "3x Variateurs Schneider ATV-320",
+      "Réseau industriel Profinet"
+    ],
+    "gallery": [
+      {
+        "image": "/images/yacco/armoire.jpg",
+        "caption": "L'armoire électrique"
+      },
+      {
+        "image": "/images/yacco/ihm.jpg",
+        "caption": "Interface Homme-Machine (IHM)"
+      }
+    ],
+    "body": "## ⚙️ Le processus de production\n\nPour bien comprendre le rôle des convoyeurs, voici le parcours précis d'un bidon d'huile tout au long de cette ligne :\n\n1. **💧 Le remplissage :** Le cycle débute par la remplisseuse, qui dose et injecte l'huile dans les bidons vides en entrée de ligne.\n2. **🔥 Le thermoscellage :** Les bidons passent ensuite dans une thermoscelleuse. Cette machine chauffe et dépose une opercule pour garantir la parfaite étanchéité du produit.\n3. **🏷️ L'étiquetage :** Arrivée dans l'étiqueteuse, où l'habillage visuel du bidon et les codes-barres de traçabilité sont appliqués.\n4. **📦 L'encaissage :** Enfin, la ligne s'achève par une encaisseuse qui regroupe et range proprement les bidons dans des cartons, prêts pour la zone de stockage.\n\n![Aperçu 3D de la ligne complète](/images/LigneYacco.png)\n\n## 🛡️ Sécurité, Diagnostic & Supervision\n\nSur ce projet, nous gérons tous les aléas possibles (défaut moteur, bourrages suite à l'arrêt d'une machine, etc.). Pour dépanner au plus vite, chaque anomalie remonte sous forme d'alarme sur l'IHM, permettant un **diagnostic immédiat**.\n\nLa ligne est entièrement configurable depuis l'Interface Homme-Machine :\n\n- Aide à la mise en service\n- Changement de modes (Manuel / Automatique)\n- Réglage de la vitesse des convoyeurs\n- Acquittement et diagnostic matériel\n- Visualisation du process en temps réel"
+  },
+  {
+    "slug": "retrofit-safety-stacker",
+    "title": "Retrofit Safety d'un stacker",
+    "emoji": "⚡",
+    "summary": "Étude électrique et intégration d'un automate de sécurité sur un stacker et une emballeuse.",
+    "status": "En développement",
+    "accent": "green",
+    "order": 2,
+    "cover": "",
+    "objective": "Réaliser la mise en conformité sécurité et le retrofit électrique d'un stacker et d'une emballeuse industrielle.",
+    "duration": "En cours",
+    "tags": [
+      "Safety",
+      "Étude électrique",
+      "Automate de sécurité"
+    ],
+    "timeline": [],
+    "hardware": [],
+    "gallery": [],
+    "body": "Réalisation d'un retrofit sur un stacker et une emballeuse.\n\n> En développement ! Un peu de patience, la documentation et les photos arrivent prochainement."
+  }
+]
