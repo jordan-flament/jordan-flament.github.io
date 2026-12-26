@@ -643,7 +643,7 @@ function handleRoute() {
 
 /* ---------- Bootstrap ---------- */
 async function loadJson(path) {
-  const res = await fetch(path);
+  const res = await fetch(path, { cache: 'no-cache' });
   if (!res.ok) throw new Error(`HTTP ${res.status} loading ${path}`);
   return res.json();
 }
