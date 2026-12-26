@@ -14,8 +14,7 @@
       "title": "Diplôme d'ingénieur en génie électrique et mécatronique",
       "school": "Polytech'Lille",
       "logo": "/images/polytech.jpg",
-      "location": "59655 - Villeneuve d'Ascq",
-      "mention": ""
+      "location": "59655 - Villeneuve d'Ascq"
     },
     {
       "period": "09/2024 - 08/2025",
@@ -30,24 +29,21 @@
       "title": "BTS électrotechnique",
       "school": "Les compagnons du devoir et du tour de France",
       "logo": "/images/compagnons.jpg",
-      "location": "37100 - Tours",
-      "mention": ""
+      "location": "37100 - Tours"
     },
     {
       "period": "09/2022 - 08/2023",
       "title": "Titre pro Technicien Supérieur en Maintenance Industrielle",
       "school": "Les compagnons du devoir et du tour de France",
       "logo": "/images/compagnons.jpg",
-      "location": "37100 - Tours",
-      "mention": ""
+      "location": "37100 - Tours"
     },
     {
       "period": "09/2021 - 08/2022",
       "title": "Titre pro Technicien en Maintenance Industrielle",
       "school": "Les compagnons du devoir et du tour de France",
       "logo": "/images/compagnons.jpg",
-      "location": "59491 - Villeneuve d'Ascq",
-      "mention": ""
+      "location": "59491 - Villeneuve d'Ascq"
     },
     {
       "period": "09/2018 - 08/2021",
@@ -62,8 +58,7 @@
       "title": "BEP Électrotechnique",
       "school": "Les compagnons du devoir et du tour de France",
       "logo": "/images/compagnons.jpg",
-      "location": "59491 - Villeneuve d'Ascq",
-      "mention": ""
+      "location": "59491 - Villeneuve d'Ascq"
     }
   ],
   "experiences": [
@@ -82,7 +77,6 @@
         "PnozMultiConfigurator",
         "Windowserie",
         "Réseaux",
-        "Robotique : KUKA",
         "Réalisation de schémas électriques (See-Electrical Expert)"
       ]
     },
