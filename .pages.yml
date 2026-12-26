@@ -61,6 +61,9 @@ content:
           - name: value
             label: Valeur (ex. 12e Mondial)
             type: string
+          - name: since
+            label: Date de début auto (AAAA-MM, optionnel)
+            type: string
           - name: label
             label: Légende
             type: string

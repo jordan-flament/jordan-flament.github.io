@@ -18,12 +18,13 @@
       "label": "WorldSkills Lyon 2024"
     },
     {
-      "value": "7+ ans",
+      "value": "8+ ans",
+      "since": "2018-08",
       "label": "Parcours en alternance"
     },
     {
-      "value": "Compagnons",
-      "label": "Tour de France"
+      "value": "Ingénieur",
+      "label": "et Compagnons du Devoir"
     }
   ]
 }

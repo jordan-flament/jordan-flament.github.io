@@ -8,6 +8,7 @@
       "items": [
         "TIA Portal",
         "PCS7",
+        "PCS neo",
         "Step 7",
         "EcoStruxure",
         "Unity Pro",
@@ -58,7 +59,7 @@
         "PHP / JavaScript",
         "HTML / CSS / LaTeX",
         "Windows / Linux",
-        "Robotique : Fanuc / Stäubli"
+        "Robotique : Fanuc / Stäubli / KUKA"
       ]
     }
   ]

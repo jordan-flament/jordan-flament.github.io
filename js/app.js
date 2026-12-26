@@ -42,6 +42,21 @@ function safeExternalUrl(url) {
   return /^https?:/i.test(val) ? val : '#';
 }
 
+function computeYearsSince(sinceStr) {
+  const match = String(sinceStr || '').trim().match(/^(\d{4})-(\d{1,2})(?:-(\d{1,2}))?$/);
+  if (!match) return '';
+  const startYear = Number(match[1]);
+  const startMonth = Number(match[2]) - 1;
+  const startDay = match[3] ? Number(match[3]) : 1;
+  const now = new Date();
+  let years = now.getFullYear() - startYear;
+  const beforeAnniversary =
+    now.getMonth() < startMonth ||
+    (now.getMonth() === startMonth && now.getDate() < startDay);
+  if (beforeAnniversary) years -= 1;
+  return `${Math.max(0, years)}+ ans`;
+}
+
 /* ---------- Theme ---------- */
 function initTheme() {
   const saved = localStorage.getItem('portfolio-theme');
@@ -196,12 +211,15 @@ function renderHero(profile) {
           </div>
           ${highlights.length ? `
             <div class="hero-stats">
-              ${highlights.map((h) => `
+              ${highlights.map((h) => {
+                const displayVal = h.since ? (computeYearsSince(h.since) || h.value) : h.value;
+                return `
                 <div class="stat-item">
-                  <span class="stat-value">${escapeHtml(h.value)}</span>
+                  <span class="stat-value">${escapeHtml(displayVal)}</span>
                   <span class="stat-label">${escapeHtml(h.label)}</span>
                 </div>
-              `).join('')}
+              `;
+              }).join('')}
             </div>
           ` : ''}
         </div>
