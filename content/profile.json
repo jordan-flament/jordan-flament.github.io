@@ -1,0 +1,30 @@
+{
+  "name": "Jordan Flament",
+  "role": "Ingénieur en génie électrique et mécatronique en formation",
+  "badge": "Polytech'Lille · Automatisme & Génie électrique",
+  "headline": "Bienvenue sur mon Portfolio",
+  "bio": "Je suis Jordan Flament, Ingénieur en génie électrique et mécatronique en formation, passionné par l'optimisation des systèmes industriels et tout particulièrement l'automatisme.",
+  "subbio": "À travers ce site, je vous invite à découvrir mon parcours professionnel ainsi que les différents projets techniques sur lesquels j'ai eu l'opportunité de travailler.",
+  "photo": "/images/profil.jpg",
+  "favicon": "/images/france.webp",
+  "cv": "/images/CV.pdf",
+  "email": "flamentjordan060803@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/jordan-flament-6247b41b6",
+  "analyticsId": "G-06NNT8QSN9",
+  "contactIntro": "Mon profil vous intéresse ? Vous avez une question sur l'un de mes projets ou vous souhaitez échanger sur des opportunités dans l'automatisme et la mécatronique ? N'hésitez pas à me contacter directement sur la plateforme de votre choix !",
+  "highlights": [
+    {
+      "value": "12e Mondial",
+      "label": "WorldSkills Lyon 2024"
+    },
+    {
+      "value": "8+ ans",
+      "since": "2018-08",
+      "label": "Parcours en alternance"
+    },
+    {
+      "value": "Ingénieur",
+      "label": "Génie électrique et Automatisme"
+    }
+  ]
+}

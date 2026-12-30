@@ -1,0 +1,112 @@
+{
+  "logo": "/images/worldskills.png",
+  "intro": "En 2022, j'ai fait le choix de repousser mes limites en participant aux WorldSkills (anciennement Olympiades des Métiers), la plus grande compétition de métiers au monde. Engagé dans la catégorie Électrotechnique et Automatisme Industriel, cette aventure m'a demandé un investissement total et m'a permis de franchir plusieurs étapes décisives :",
+  "achievements": [
+    {
+      "icon": "🥇",
+      "image": "",
+      "title": "Médaille d'Or",
+      "subtitle": "Hauts-de-France",
+      "accent": "gold"
+    },
+    {
+      "icon": "🥉",
+      "image": "",
+      "title": "Médaille de Bronze",
+      "subtitle": "Finales Nationales",
+      "accent": "bronze"
+    },
+    {
+      "icon": "",
+      "image": "/images/france.webp",
+      "title": "Équipe de France",
+      "subtitle": "Qualification",
+      "accent": "france"
+    },
+    {
+      "icon": "🌍",
+      "image": "",
+      "title": "12ème Mondiale",
+      "subtitle": "Lyon 2024",
+      "accent": "blue"
+    }
+  ],
+  "links": [
+    {
+      "label": "🌐 WorldSkills France",
+      "url": "https://www.worldskills-france.org/"
+    },
+    {
+      "label": "⚙️ Fiche métier - Électrotechnique et Automatisme Industriel",
+      "url": "https://www.worldskills-france.org/metiers/electrotechnique-et-automatisme-industriel/"
+    }
+  ],
+  "lyon2024": {
+    "title": "Ma réalisation (Mondial Lyon 2024)",
+    "intro": "L'épreuve est un véritable marathon technique qui consiste à réaliser sur 4 jours :",
+    "breakdown": [
+      {
+        "icon": "⚡",
+        "value": "12h",
+        "label": "Installation électrique"
+      },
+      {
+        "icon": "💻",
+        "value": "6h",
+        "label": "Programmation TIA Portal"
+      },
+      {
+        "icon": "📐",
+        "value": "1h",
+        "label": "Schéma FluidSim"
+      },
+      {
+        "icon": "🔍",
+        "value": "1h",
+        "label": "Recherche de 5 pannes"
+      }
+    ],
+    "photosIntro": "Voici un aperçu de mon travail lors de cette épreuve internationale :",
+    "photos": [
+      {
+        "image": "/images/photo1.jpg",
+        "alt": "Épreuve WorldSkills Photo 1",
+        "caption": "Épreuve WorldSkills Lyon 2024"
+      },
+      {
+        "image": "/images/photo3.jpg",
+        "alt": "Épreuve WorldSkills Photo 2",
+        "caption": "Installation industrielle — Mondial Lyon 2024"
+      }
+    ],
+    "flickrUrl": "https://www.flickr.com/photos/worldskillsfrance/albums/72177720320070698",
+    "flickrLabel": "📸 Voir l'album complet sur Flickr"
+  },
+  "engagementsTitle": "Mon engagement post-compétition",
+  "engagements": [
+    {
+      "icon": "📋",
+      "title": "Expert Référent Territorial (ERT)",
+      "color": "purple",
+      "intro": "Je joue aujourd'hui un rôle majeur dans le développement du métier en région à l'échelle nationale :",
+      "bullets": [
+        "Création de sujets de compétitions régionales en tronc commun.",
+        "Suivi rigoureux des épreuves en région.",
+        "Accompagnement sur l'utilisation du sujet, des règles et du système de notation (CIS).",
+        "Organisation logistique et matérielle des compétitions.",
+        "Développement général du métier de l'échelle régionale à nationale."
+      ]
+    },
+    {
+      "icon": "🤝",
+      "title": "Bénévole Équipe Métier",
+      "color": "orange",
+      "intro": "Je participe activement à l'entraînement et à la transmission de mon savoir :",
+      "bullets": [
+        "Accompagnement technique du candidat représentant la France (programmation, schémas).",
+        "Développement de nouveaux sujets d'entraînement et de compétition.",
+        "Création de supports de formation pour booster la progression des futurs candidats."
+      ]
+    }
+  ]
+}
